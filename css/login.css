@@ -1,0 +1,145 @@
+/* Background */
+body.login-page {
+  background-color: #f4f6f9 !important;
+}
+
+/* Login Box */
+.login-box {
+  width: 400px !important;
+  margin: 7% auto !important;
+}
+
+/* Header/Logo - Background Gelap */
+.login-logo {
+  background-color: #5a5a5a !important;
+  color: white !important;
+  padding: 25px 20px !important;
+  text-align: center !important;
+  font-size: 28px !important;
+  font-weight: bold !important;
+  letter-spacing: 1px !important;
+  margin-bottom: 0 !important;
+  border-radius: 4px 4px 0 0 !important;
+}
+
+.login-logo a {
+  color: white !important;
+}
+
+/* Card */
+.login-card-body {
+  padding: 40px 35px !important;
+}
+
+.card {
+  box-shadow: 0 0 20px rgba(0,0,0,0.1) !important;
+  border: none !important;
+  border-radius: 0 0 4px 4px !important;
+  margin-bottom: 0 !important;
+}
+
+/* Login Title */
+.login-box-msg {
+  font-size: 22px !important;
+  font-weight: 600 !important;
+  margin-bottom: 25px !important;
+  color: #333 !important;
+  text-align: left !important;
+}
+
+/* Form Labels */
+.form-label {
+  font-weight: 500 !important;
+  color: #666 !important;
+  margin-bottom: 8px !important;
+  display: block !important;
+  font-size: 14px !important;
+}
+
+/* Form Controls */
+.form-control {
+  height: 45px !important;
+  border: 1px solid #ddd !important;
+  border-radius: 4px !important;
+  padding: 10px 15px !important;
+}
+
+.form-control:focus {
+  border-color: #5a5a5a !important;
+  box-shadow: 0 0 0 0.2rem rgba(90, 90, 90, 0.15) !important;
+}
+
+.form-group {
+  margin-bottom: 20px !important;
+}
+
+/* Remember Me Checkbox */
+.remember-me {
+  margin: 20px 0 !important;
+}
+
+.remember-me input[type="checkbox"] {
+  margin-right: 8px !important;
+  cursor: pointer !important;
+}
+
+.remember-me label {
+  font-weight: normal !important;
+  color: #666 !important;
+  cursor: pointer !important;
+  margin-bottom: 0 !important;
+  font-size: 14px !important;
+}
+
+/* Login Button */
+.btn-login {
+  background-color: #5a5a5a !important;
+  border: none !important;
+  color: white !important;
+  height: 50px !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  letter-spacing: 1px !important;
+  border-radius: 4px !important;
+  margin-top: 10px !important;
+  width: 100% !important;
+}
+
+.btn-login:hover {
+  background-color: #474747 !important;
+  color: white !important;
+}
+
+/* Forgot Password Link */
+.forgot-password {
+  text-align: center !important;
+  margin-top: 20px !important;
+}
+
+.forgot-password a {
+  color: #999 !important;
+  text-decoration: none !important;
+  font-size: 14px !important;
+}
+
+.forgot-password a:hover {
+  color: #5a5a5a !important;
+  text-decoration: underline !important;
+}
+
+/* Show Password Checkbox */
+input[type="checkbox"]#showPassword,
+input[type="checkbox"]#showPassword1,
+input[type="checkbox"]#showPassword2 {
+  width: 18px !important;
+  height: 18px !important;
+  margin-top: 2px !important;
+  cursor: pointer !important;
+}
+
+input[type="checkbox"]#showPassword + label,
+input[type="checkbox"]#showPassword1 + label,
+input[type="checkbox"]#showPassword2 + label {
+  user-select: none !important;
+  margin-bottom: 0 !important;
+}
